@@ -8,6 +8,19 @@
     <script src="app.js" defer></script>
   </head>
   <body>
-    
+    <main>
+      <input type="text" id="city-input" placeholder="Enter city name" />
+      <button id="search-button">Get Weather</button>
+      <section id="weather-info">
+        <img id="weather-icon" src="" alt="Weather icon" />
+        <p id="temperature">Temperature</p>
+        <h2 id="city-name">City Name</h2>
+        <div id="weather-metrics">
+          <div id="humidity">Humidity: <span id="humidity-value"></span></div>
+          <div id="wind-speed">Wind Speed: <span id="wind-speed-value"></span></div>
+          <div id="uv-index">UV Index: <span id="uv-index-value"></span></div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
