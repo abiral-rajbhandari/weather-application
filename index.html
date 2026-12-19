@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Weather Application</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
     <script src="app.js" defer></script>
   </head>
   <body>
@@ -21,24 +27,24 @@
 
       <!-- Third Child: Main Weather Information -->
       <section id="weather-info">
-        <img id="weather-icon" src="" alt="Weather icon" />
-        <p id="temperature">Temperature</p>
-        <h2 id="city-name">City Name</h2>
+        <div id="image-container"><img id="weather-icon" src="https://uxwing.com/wp-content/themes/uxwing/download/weather/weather-icon.png" alt="Weather icon" /></div>
+        <p id="temperature">6 &deg;C</p>
+        <h2 id="city-name">Kathmandu, Nepal</h2>
       </section>
 
       <!-- Fourth Child: Additional Weather Information -->
       <section id="weather-details">
         <div id="humidity">
           <h3>Humidity</h3>
-          <p id="humidity-value">--</p>
+          <p id="humidity-value">70%</p>
         </div>
         <div id="wind-speed">
           <h3>Wind Speed</h3>
-          <p id="wind-speed-value">--</p>
+          <p id="wind-speed-value">12 km/hr</p>
         </div>
         <div id="uv-index">
           <h3>UV Index</h3>
-          <p id="uv-index-value">--</p>
+          <p id="uv-index-value">5</p>
         </div>
       </section>
     </main>
