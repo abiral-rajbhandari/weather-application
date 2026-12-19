@@ -1,0 +1,120 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: #26668b;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#weather-container {
+  padding: 24px;
+  background-color: #c5eefb;
+  max-width: 500px;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(38, 102, 139, 0.16);
+}
+
+#heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 24px;
+}
+
+#search-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(38, 102, 139, 0.08);
+}
+
+#city-input {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 16px;
+  background-color: #e8f6fa;
+  color: #26668b;
+}
+
+#search-button {
+  position: absolute;
+  right: 8px;
+  padding: 12px 24px;
+  background-color: #27648b;
+  color: #e8f6fa;
+  font-size: 14px;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+#weather-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 40px;
+}
+
+#temperature {
+  font-size: 64px;
+}
+
+#image-container {
+  width: 150px;
+  height: 150px;
+}
+
+#weather-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#weather-details {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+#weather-details > div {
+  background-color: #e8f6fa;
+  padding: 24px;
+  text-align: center;
+  flex: 1;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(38, 102, 139, 0.08);
+}
+
+#humidity {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#wind-speed {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#uv-index {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#weather-details h3 {
+  white-space: nowrap;
+}
