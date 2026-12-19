@@ -8,17 +8,37 @@
     <script src="app.js" defer></script>
   </head>
   <body>
-    <main>
-      <input type="text" id="city-input" placeholder="Enter city name" />
-      <button id="search-button">Get Weather</button>
+    <!-- Parent Container -->
+    <main id="weather-container">
+      <!-- First Child: Application Heading -->
+      <h1 id="heading">Weather Forecast</h1>
+
+      <!-- Second Child: Search Section -->
+      <form id="search-container">
+        <input type="text" id="city-input" placeholder="Enter city name" />
+        <button type="submit" id="search-button">Get Weather</button>
+      </form>
+
+      <!-- Third Child: Main Weather Information -->
       <section id="weather-info">
         <img id="weather-icon" src="" alt="Weather icon" />
         <p id="temperature">Temperature</p>
         <h2 id="city-name">City Name</h2>
-        <div id="weather-metrics">
-          <div id="humidity">Humidity: <span id="humidity-value"></span></div>
-          <div id="wind-speed">Wind Speed: <span id="wind-speed-value"></span></div>
-          <div id="uv-index">UV Index: <span id="uv-index-value"></span></div>
+      </section>
+
+      <!-- Fourth Child: Additional Weather Information -->
+      <section id="weather-details">
+        <div id="humidity">
+          <h3>Humidity</h3>
+          <p id="humidity-value">--</p>
+        </div>
+        <div id="wind-speed">
+          <h3>Wind Speed</h3>
+          <p id="wind-speed-value">--</p>
+        </div>
+        <div id="uv-index">
+          <h3>UV Index</h3>
+          <p id="uv-index-value">--</p>
         </div>
       </section>
     </main>
