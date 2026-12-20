@@ -17,7 +17,7 @@ body {
 #weather-container {
   padding: 24px;
   background-color: #c5eefb;
-  max-width: 500px;
+  /* max-width: 600px; */
   border-radius: 16px;
   box-shadow: 0 12px 32px rgba(38, 102, 139, 0.16);
 }
@@ -66,10 +66,6 @@ body {
   padding: 40px;
 }
 
-#temperature {
-  font-size: 64px;
-}
-
 #image-container {
   width: 150px;
   height: 150px;
@@ -82,9 +78,8 @@ body {
 }
 
 #weather-details {
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
 }
 
@@ -109,12 +104,20 @@ body {
   gap: 16px;
 }
 
-#uv-index {
+#description {
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
-#weather-details h3 {
+#weather-details h3,p {
   white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+
+    #weather-details{
+        grid-template-columns: 1fr;
+    }
+    
 }
