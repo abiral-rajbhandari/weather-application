@@ -59,7 +59,7 @@ form.addEventListener("submit", async (event) => {
   }
 });
 
-// function to fetch weatherDetails
+// Function to fetch weatherDetails
 async function getWeatherDetails(lat, lon) {
   // fetch weather details using extracted lat and lon data
   const response = await fetch(
@@ -87,20 +87,20 @@ async function getWeatherDetails(lat, lon) {
 const weatherImages = {
     "01d": "images/clear-day.svg",
     "01n": "images/clear-night.svg",
-    "02d": "images/cloudy.svg",
-    "02n": "images/cloudy.svg",
-    "03d": "images/cloudy.svg",
-    "03n": "images/cloudy.svg",
-    "04d": "images/overcast.svg",
-    "04n": "images/overcast.svg",
-    "09d": "images/rain.svg",
-    "09n": "images/rain.svg",
-    "10d": "images/rain.svg",
-    "10n": "images/rain.svg",
-    "11d": "images/thunderstorms.svg",
-    "11n": "images/thunderstorms.svg",
-    "13d": "images/snow.svg",
-    "13n": "images/snow.svg",
+    "02d": "images/partly-cloudy-day.svg",
+    "02n": "images/partly-cloudy-night.svg",
+    "03d": "images/partly-cloudy-day.svg",
+    "03n": "images/partly-cloudy-night.svg",
+    "04d": "images/overcast-clouds-day.svg",
+    "04n": "images/overcast-clouds-night.svg",
+    "09d": "images/few-rain-day.svg",
+    "09n": "images/few-rain-night.svg",
+    "10d": "images/overcast-day-rain.svg",
+    "10n": "images/overcast-night-rain.svg",
+    "11d": "images/thunderstorms-day.svg",
+    "11n": "images/thunderstorms-night.svg",
+    "13d": "images/overcast-day-snow.svg",
+    "13n": "images/overcast-night-snow.svg",
     "50d": "images/mist.svg",
     "50n": "images/mist.svg"
   };

@@ -11,6 +11,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
+    <link rel="icon" type="image/png" href="images/partly-cloudy-day.svg">
     <script src="app.js" defer></script>
   </head>
   <body>
@@ -22,13 +23,13 @@
 
       <!-- Second Child: Search Section -->
       <form id="search-container">
-        <input type="text" id="city-input" placeholder="Enter city name" />
+        <input type="text" id="city-input" placeholder="Enter city name" required />
         <button type="submit" id="search-button">Get Weather</button>
       </form>
 
       <!-- Third Child: Main Weather Information -->
       <section id="weather-info">
-        <div id="image-container"><img id="weather-icon" src="images/clear-day.svg" alt="Weather Image" /></div>
+        <div id="image-container"><img id="weather-icon" src="images/few-rain-day.svg" alt="Weather Image" /></div>
         <h2 id="temperature">What's the weather like?</h2>
         <p id="city-name">Search for a city to get the latest weather information.</p>
       </section>
