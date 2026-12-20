@@ -8,7 +8,7 @@ form.addEventListener("submit", async (event) => {
   // We grab city input value when user submits not before because it would grab city input value before user types anything and city input we sent to make api request would be an empty string
   const city = document.querySelector("#city-input").value.trim(); // grab the user's city input value
 
-  // Input validation: check if the user submitted an empty input field
+  // Input validation: check if the user submitted an empty input field on submit
   if (!city) {
     alert("Please enter a city name.");
     return; // exit the function execution
