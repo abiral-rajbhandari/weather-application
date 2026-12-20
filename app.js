@@ -59,7 +59,7 @@ form.addEventListener("submit", async (event) => {
   }
 });
 
-// function to fetch weatherDetails
+// Function to fetch weatherDetails
 async function getWeatherDetails(lat, lon) {
   // fetch weather details using extracted lat and lon data
   const response = await fetch(
