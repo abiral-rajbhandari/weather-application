@@ -13,20 +13,26 @@ form.addEventListener("submit", async (event) => {
     alert("Please enter a city name.");
     return; // exit the function execution
   }
+
+  // Create a loader when user clicks submit button before fetch; because  await fetch() holds execution of the other program of the function
+  const submitButton = document.querySelector("#search-button");
+  submitButton.textContent = "Getting data...";
+  submitButton.disabled = true;
+
   try {
     // Fetch lat, lon using city
     const response = await fetch(
       `https://api.openweathermap.org/geo/1.0/direct?q=${city}&appid=${APIKey}`,
     );
-    
+
     // Check whether the API request was successful
     // response is a object returned by the api that has ok property that will be true or false
     // if api respond with 404, fetch usually considers req was completed and then catch block never executes. So we need to check if response was success or not, if not then only catch block executes
     if (!response.ok) {
       throw new Error("Geocoding API request failed.");
     }
-
     const data = await response.json();
+
     // if user types "sdvdbvjdv" the api req is made, but there is no such city then the api will respond with an empty array [] i.e data.length === 0    
     // This checks whether OpenWeatherMap's Geocoding API could find the requested location.
     if(data.length === 0){
@@ -46,6 +52,10 @@ form.addEventListener("submit", async (event) => {
     document.querySelector("#city-input").value = "";
   } catch (error) {
     console.error("Something went wrong:" + error);
+  } finally {
+    // finally is primarily used for cleanup tasks that must happen whether an action succeeds or fails
+    submitButton.textContent = "Get Weather";
+    submitButton.disabled = false;
   }
 });
 
