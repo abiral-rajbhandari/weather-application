@@ -62,17 +62,27 @@ Weather-Application/
 ├── index.html
 ├── style.css
 ├── app.js
+├── README.md
 │
-└── images/
-    ├── clear-day.svg
-    ├── clear-night.svg
-    ├── cloudy.svg
-    ├── overcast.svg
-    ├── rain.svg
-    ├── thunderstorms.svg
-    ├── snow.svg
-    ├── mist.svg
-    └── not-available.svg
+├── images/
+│   ├── clear-day.svg
+│   ├── clear-night.svg
+│   ├── partly-cloudy-day.svg
+│   ├── partly-cloudy-night.svg
+│   ├── overcast-clouds-day.svg
+│   ├── overcast-clouds-night.svg
+│   ├── few-rain-day.svg
+│   ├── few-rain-night.svg
+│   ├── overcast-day-rain.svg
+│   ├── overcast-night-rain.svg
+│   ├── thunderstorms-day.svg
+│   ├── thunderstorms-night.svg
+│   ├── overcast-day-snow.svg
+│   ├── overcast-night-snow.svg
+│   └── mist.svg
+│
+└── docs/
+    └── logic.md
 ```
 
 ## 🚀 Getting Started
